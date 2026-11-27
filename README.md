@@ -118,7 +118,7 @@ Dongleの`build.yaml`に`prospector_adapter`シールドを追加します。
 ---
 include:
   - board: xiao_ble//zmk
-    shield: [YOUR_KEYBOARD_SHIELD]_dongle prospector_adapter
+    shield: [YOUR_KEYBOARD_SHIELD]_dongle prospector_debugger
 ```
 
 ## 画面の選択
